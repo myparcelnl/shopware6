@@ -43,9 +43,8 @@ Claude Code cannot load the plugin and works without it.
 
 ## Run the tests
 
-This repository has no automated tests, and no workflow runs for a pull request. Test your
-change by hand in a Shopware shop that runs the plugin. Enter a MyParcel API key in the
-plugin configuration, and use the button "API Connection test" there to check the
-connection.
+This repository has no automated tests. Test your change by hand in a Shopware shop that
+runs the plugin. Enter a MyParcel API key in the plugin configuration, and use the button
+"API Connection test" there to check the connection.
 
 [conventional commit]: https://www.conventionalcommits.org/en/v1.0.0/#summary
