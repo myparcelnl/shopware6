@@ -5,9 +5,9 @@
 - **Every pull request has a GitHub issue.** Search the existing issues first. When no
   issue exists, open one, and then link it in the pull request with `Fixes #123`. The issue
   is where we agree on the problem before somebody reviews a solution.
-- **Create your branch from `main`.** When the problem occurs only in the version for
-  Shopware 6.4, create the branch from `trunk/for-shopware-6-4`, and open the pull request
-  against that branch.
+- **Create your branch from `main`.** The version for Shopware 6.4 gets security fixes
+  only. For such a fix, create the branch from `trunk/for-shopware-6-4`, and open the pull
+  request against that branch.
 - **The title of the pull request is a [conventional commit]**, such as
   `fix: charge the mailbox price for a mailbox package`. We squash a pull request into one
   commit.
