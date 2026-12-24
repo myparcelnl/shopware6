@@ -37,14 +37,16 @@ make install-plugin
 
 Run `make build` after a change to the JavaScript. Run `make help` to list the targets.
 
-`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
-MyParcel developers. Only they can read the repository that holds it. For everyone else,
-Claude Code cannot load the plugin and works without it.
-
 ## Run the tests
 
 This repository has no automated tests. Test your change by hand in a Shopware shop that
 runs the plugin. Enter a MyParcel API key in the plugin configuration, and use the button
 "API Connection test" there to check the connection.
+
+## Using Claude
+
+`.claude/settings.json` turns on the Claude Code plugin `external-integrations-basekit` for
+MyParcel developers. Only they can read the repository that holds it. For everyone else,
+Claude Code cannot load the plugin and works without it.
 
 [conventional commit]: https://www.conventionalcommits.org/en/v1.0.0/#summary

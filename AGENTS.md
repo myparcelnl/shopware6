@@ -6,8 +6,8 @@
 - Read `CONTRIBUTING.md` before you change a file, open an issue or open a pull request.
   Follow every rule and workflow that it defines, also for code and development.
   Developers and agents follow the same rules, so this file does not repeat them.
-- This repository configures no linter and no formatter. Follow the existing style of the
-  code. A change in another style hides the real change in the diff.
+- Where no linter or formatter enforces a standard, follow the existing style of the code.
+  A change in another style hides the real change in the diff.
 
 ### MyParcel stack
 

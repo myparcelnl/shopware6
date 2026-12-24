@@ -7,10 +7,6 @@ This Shopware 6 extension connects a Shopware shop to MyParcel. It shows MyParce
 delivery options in the checkout. It also allows you to export your orders to the
 MyParcel [Backoffice]. Single order exports as well as batch exports are possible.
 
-Welcome to the Shopware 6 MyParcel repository on GitHub. Here you can browse
-the source, look at open issues and keep
-track of development.
-
 > :warning: **Note**: A MyParcel API key is required for this plugin. You
 > can [generate one] in your [Backoffice].
 
