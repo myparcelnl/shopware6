@@ -8,9 +8,14 @@
 - **Create your branch from `main`.** The version for Shopware 6.4 gets security fixes
   only. For such a fix, create the branch from `trunk/for-shopware-6-4`, and open the pull
   request against that branch.
+- **Keep your pull request small and about one subject.** That makes it easier to review.
 - **The title of the pull request is a [conventional commit]**, such as
   `fix: charge the mailbox price for a mailbox package`. We squash a pull request into one
   commit.
+- **Report a security vulnerability in private.** Send an email to security@myparcel.nl, and do
+  not open a public issue.
+- **Please write in English**, so that everyone can understand it. An issue in Dutch is fine
+  too.
 
 ## Set up the project
 

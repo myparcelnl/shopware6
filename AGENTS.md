@@ -5,7 +5,7 @@
 - Read `README.md` for what this project does and who uses it.
 - Read `CONTRIBUTING.md` before you change a file, open an issue or open a pull request.
   Follow every rule and workflow that it defines, also for code and development.
-  Developers and agents follow the same rules, so this file does not repeat them.
+  Developers and agents follow the same rules. This file repeats only what agents often break.
 - Where no linter or formatter enforces a standard, follow the existing style of the code.
   A change in another style hides the real change in the diff.
 
@@ -34,7 +34,7 @@
   pull request there when you add a feature or make the manual stale.
 - `CONTRIBUTING.md`: what a developer or an agent must know to set up and contribute code.
 - `docs/`: what is too long for `CONTRIBUTING.md`, for the same developer or agent.
-- `AGENTS.md`: rules for agents only, and context that an agent cannot look up.
+- `AGENTS.md`: rules that only agents need or often break, and context they cannot look up.
 
 ## Issues
 
@@ -74,16 +74,16 @@
 - Keep a pull request small: one change per pull request, and nothing outside the scope of
   its issue. A reviewer cannot approve a change that the issue does not ask for.
 - Put pull requests that build on each other in a GitHub stack with
-  [`gh stack`](https://gh.io/stacks). A stack shows the reviewer the order, and each pull
-  request shows only its own diff.
+  [`gh stack`](https://gh.io/stacks), so that the reviewer sees the order. A stack does not
+  work from a fork: there, name the other pull request in a `Depends on <url>` line.
 
 ## AI disclaimer
 
-Required on every GitHub issue and every pull request from a developer outside MyParcel
-when an AI agent wrote a part of it. The maintainers review text from an agent in a
-different way than text from a person. The disclaimer says that an AI agent wrote it, which
-parts a person wrote, and if a person reviewed it. Put it as the last block of an issue. In
-a pull request, put it below the references and above `BREAKING CHANGE:`.
+Required on every GitHub issue and every pull request when an AI agent wrote a part of it.
+The maintainers review text from an agent in a different way than text from a person. The
+disclaimer says that an AI agent wrote it, which parts a person wrote, and if a person
+reviewed it. Put it as the last block of an issue. In a pull request, put it below the
+references and above `BREAKING CHANGE:`.
 
 ```
 > [!NOTE]
